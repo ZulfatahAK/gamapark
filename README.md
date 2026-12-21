@@ -190,17 +190,6 @@ Halaman profil menampilkan informasi akun pengguna dan informasi aplikasi GamaPa
 
 ![Halaman Profil](screenshots/profil.png)
 
-### 5.8 Dashboard Administrator
-
-Dashboard administrator menyajikan ringkasan data parkir untuk mendukung proses pemantauan dan pengelolaan.
-
-![Dashboard Administrator](screenshots/admin-dashboard.png)
-
-### 5.9 Pengelolaan Data Parkir
-
-Halaman pengelolaan data parkir menyediakan fungsi penambahan, perubahan, dan penghapusan informasi lokasi parkir.
-
-![Pengelolaan Data Parkir](screenshots/admin-parkir.png)
 
 ---
 
