@@ -1,0 +1,7 @@
+{
+  "name": "gamapark",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "react-vite"
+}
