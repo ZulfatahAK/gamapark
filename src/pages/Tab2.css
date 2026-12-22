@@ -1,0 +1,52 @@
+
+.map-content {
+  --background: #f4f6fa;
+}
+
+.map-intro {
+  padding: 18px 18px 10px;
+}
+
+.map-intro h2 {
+  color: #18364d;
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.map-intro p {
+  color: #718096;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.map-container {
+  padding: 0 12px;
+}
+
+#parking-map {
+  width: 100%;
+  height: 430px;
+  border-radius: 14px;
+  z-index: 1;
+  overflow: hidden;
+}
+
+.map-information {
+  margin: 18px 16px;
+  padding: 16px;
+  background: white;
+  border-radius: 12px;
+}
+
+.map-information h3 {
+  font-size: 16px;
+  font-weight: 700;
+  color: #18364d;
+}
+
+.map-information p {
+  font-size: 13px;
+  color: #718096;
+  line-height: 1.5;
+}

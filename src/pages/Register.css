@@ -1,0 +1,151 @@
+
+.register-content {
+  --background: #f3f6fa;
+}
+
+.register-wrapper {
+  width: 100%;
+  max-width: 460px;
+  margin: 0 auto;
+  padding: 35px 20px 25px;
+}
+
+.register-logo {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.register-logo-icon {
+  width: 58px;
+  height: 58px;
+  margin: 0 auto 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #1675a9;
+  color: white;
+  border-radius: 16px;
+  font-size: 29px;
+}
+
+.register-logo h1 {
+  color: #18364d;
+  font-size: 27px;
+  font-weight: 800;
+  margin: 5px 0;
+}
+
+.register-logo p {
+  color: #718096;
+  font-size: 13px;
+  margin: 0;
+}
+
+.register-card {
+  background: white;
+  padding: 25px 22px;
+  border-radius: 17px;
+  box-shadow: 0 5px 22px rgba(0, 0, 0, 0.06);
+}
+
+.register-heading {
+  margin-bottom: 22px;
+}
+
+.register-heading h2 {
+  color: #18364d;
+  font-size: 22px;
+  font-weight: 700;
+  margin: 0 0 8px;
+}
+
+.register-heading p {
+  color: #718096;
+  font-size: 13px;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.register-field {
+  margin-bottom: 17px;
+}
+
+.register-field label {
+  display: block;
+  color: #334155;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.register-input {
+  --background: #f7f9fc;
+  --color: #18364d;
+  --placeholder-color: #94a3b8;
+  --padding-start: 12px;
+  --padding-end: 12px;
+  --border-radius: 9px;
+
+  min-height: 48px;
+  border: 1px solid #e2e8f0;
+  border-radius: 9px;
+  font-size: 13px;
+}
+
+.register-input ion-icon {
+  color: #1675a9;
+  margin-right: 10px;
+  font-size: 18px;
+}
+
+.register-error {
+  font-size: 12px;
+  margin: 5px 0 12px;
+}
+
+.register-button {
+  --background: #1675a9;
+  --background-hover: #125f89;
+  --border-radius: 9px;
+
+  height: 48px;
+  margin-top: 10px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.register-footer {
+  text-align: center;
+  margin-top: 22px;
+}
+
+.register-footer p {
+  color: #718096;
+  font-size: 13px;
+}
+
+.register-footer span {
+  color: #1675a9;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.register-copyright {
+  text-align: center;
+  margin-top: 22px;
+}
+
+.register-copyright p {
+  color: #94a3b8;
+  font-size: 11px;
+}
+
+@media (max-width: 360px) {
+  .register-wrapper {
+    padding: 25px 14px;
+  }
+
+  .register-card {
+    padding: 22px 17px;
+  }
+}

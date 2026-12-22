@@ -1,0 +1,157 @@
+
+.dashboard-content {
+  --background: #f5f7fa;
+}
+
+.welcome-section {
+  background: #12334b;
+  color: white;
+  padding: 28px 22px 36px;
+  border-radius: 0 0 24px 24px;
+}
+
+.welcome-label {
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  color: #b8d4e8;
+  font-weight: 700;
+}
+
+.welcome-section h1 {
+  font-size: 27px;
+  font-weight: 750;
+  margin: 16px 0 8px;
+}
+
+.welcome-section > p:last-child {
+  font-size: 14px;
+  color: #d4e2ed;
+  line-height: 1.6;
+}
+
+.dashboard-container {
+  padding: 12px 14px 30px;
+  max-width: 900px;
+  margin: auto;
+}
+
+.parking-search {
+  --background: white;
+  --border-radius: 12px;
+  --box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  padding: 0;
+  margin: 8px 0 24px;
+}
+
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 18px 2px 8px;
+}
+
+.section-heading h2 {
+  font-size: 17px;
+  font-weight: 700;
+  color: #203447;
+}
+
+.summary-grid {
+  padding: 0;
+}
+
+.summary-card {
+  margin: 5px 0;
+  border-radius: 14px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
+}
+
+.summary-card ion-card-content {
+  padding: 16px;
+}
+
+.summary-icon {
+  font-size: 23px;
+  color: #2675c9;
+}
+
+.summary-card h2 {
+  font-size: 26px;
+  font-weight: 750;
+  margin: 10px 0 4px;
+  color: #203447;
+}
+
+.summary-card p {
+  font-size: 12px;
+  color: #758294;
+  margin: 0;
+}
+
+.parking-card {
+  margin: 12px 0;
+  border-radius: 14px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
+}
+
+.parking-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.parking-icon {
+  width: 42px;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #eaf2fb;
+  color: #2675c9;
+  border-radius: 12px;
+  font-size: 22px;
+}
+
+.parking-card h3 {
+  color: #203447;
+  font-size: 16px;
+  font-weight: 700;
+  margin: 14px 0 5px;
+}
+
+.parking-card p {
+  color: #758294;
+  font-size: 13px;
+  margin: 0;
+}
+
+.parking-information {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #758294;
+  font-size: 12px;
+  margin-top: 14px;
+}
+
+.detail-button {
+  margin-top: 8px;
+  margin-left: -12px;
+}
+
+.map-shortcut {
+  background: #e9f1f9;
+  border-radius: 14px;
+  padding: 18px;
+  margin-top: 22px;
+}
+
+.map-shortcut h3 {
+  color: #203447;
+  font-size: 16px;
+  margin: 0 0 7px;
+}
+
+.map-shortcut ion-text {
+  font-size: 12px;
+}
